@@ -162,6 +162,14 @@
     background:rgba(255,255,255,.7);border:1px solid rgba(183,110,121,.9);
     box-shadow:0 6px 16px rgba(157,23,77,.16)}
   .cal-btn:active{background:var(--champagne)}
+  .map-btn{margin-top:20px;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:58px;width:min(300px,86vw);padding:14px 24px;border-radius:999px;text-decoration:none;
+    font-family:"Jost",sans-serif;font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:#fff;background:linear-gradient(180deg,#ec407a,#c2185b 55%,#9d174d);
+    border:2px solid #f8bbd0;box-shadow:0 14px 30px rgba(157,23,77,.42),inset 0 1px 0 rgba(255,255,255,.45)}
+  .map-btn:active{transform:scale(.98)}
+  .map-btn svg{width:22px;height:22px;flex:none}
+  .map-btn.small{margin-top:14px;min-height:48px;width:auto;padding:11px 20px;font-size:12.5px}
 
   .dua{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(18px,5vw,21px);
     color:#6e3441;line-height:1.5;max-width:310px;margin-top:16px}
@@ -463,9 +471,15 @@
             <div class="count-box"><b id="cdS">—</b><span>Seconds</span></div>
           </div>
           <div class="venue">Rangaloo, Nagaon<br>Assam</div>
-          <p class="venue-note">Exact venue and time will be announced soon.</p>
+          <p class="venue-note">Exact time will be announced soon.</p>
+          <a class="map-btn small" target="_blank" rel="noopener"
+             href="https://maps.app.goo.gl/Je6Q9wepmnTS8i8f7?g_st=ac"
+             aria-label="Open the wedding venue location in Google Maps">
+            <svg viewBox="0 0 48 56" aria-hidden="true"><path fill="#fff" d="M24 54C24 54 4 34.5 4 20a20 20 0 1 1 40 0C44 34.5 24 54 24 54z"/><circle cx="24" cy="20" r="9" fill="#c2185b"/></svg>
+            Open in Google Maps
+          </a>
           <a class="cal-btn" target="_blank" rel="noopener"
-             href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ajaharul%20Ahmed%20%26%20Arifa%20Begum%20%E2%80%94%20Wedding&amp;dates=20271220/20271221&amp;details=Wedding%20of%20Ajaharul%20Ahmed%20and%20Arifa%20Begum.%20Exact%20venue%20and%20time%20to%20be%20announced.&amp;location=Rangaloo%2C%20Nagaon%2C%20Assam">
+             href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ajaharul%20Ahmed%20%26%20Arifa%20Begum%20%E2%80%94%20Wedding&amp;dates=20271220/20271221&amp;details=Wedding%20of%20Ajaharul%20Ahmed%20and%20Arifa%20Begum.%20Location%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FJe6Q9wepmnTS8i8f7%3Fg_st%3Dac&amp;location=Rangaloo%2C%20Nagaon%2C%20Assam">
             Add to Calendar
           </a>
         </div>
@@ -510,12 +524,14 @@
           </svg></div>
           <div class="venue" style="margin-top:8px">Rangaloo, Nagaon<br>Assam</div>
           <p class="body-text">The wedding will be celebrated at our home town,
-            <b>Rangaloo</b> in Nagaon district, Assam. The exact venue address and
-            directions will be announced soon — please keep this date free and
+            <b>Rangaloo</b> in Nagaon district, Assam. Tap the button below for
+            the exact location and directions — please keep this date free and
             plan your journey with love.</p>
-          <a class="cal-btn" target="_blank" rel="noopener"
-             href="https://www.google.com/maps/search/?api=1&amp;query=Rangaloo%2C+Nagaon%2C+Assam">
-            View Rangaloo on Map
+          <a class="map-btn" target="_blank" rel="noopener"
+             href="https://maps.app.goo.gl/Je6Q9wepmnTS8i8f7?g_st=ac"
+             aria-label="Open the wedding venue location in Google Maps">
+            <svg viewBox="0 0 48 56" aria-hidden="true"><path fill="#fff" d="M24 54C24 54 4 34.5 4 20a20 20 0 1 1 40 0C44 34.5 24 54 24 54z"/><circle cx="24" cy="20" r="9" fill="#c2185b"/></svg>
+            Open in Google Maps
           </a>
           <p class="venue-note" style="margin-top:14px">Need help reaching us? Please contact the family — we will guide you happily.</p>
         </div>
